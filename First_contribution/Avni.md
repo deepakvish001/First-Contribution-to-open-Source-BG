@@ -1,13 +1,28 @@
-# My First Open Source Contribution 🚀
+
+
+
+Avni Rajak 
 
 Hello Everyone!
 
-I am excited to be a part of the open-source community.
+I am Avni Rajak, a B.Tech Computer Science Engineering student passionate about technology, programming, and continuous learning.
 
-I believe in learning, sharing knowledge, 
-and growing together through collaboration.
+ 👩‍💻 About Me
+- 🎓 B.Tech CSE Student
+- 💻 Learning Java, Data Structures & Algorithms
+- 🌐 Exploring MERN Stack Development
+- 🤝 Interested in Open Source Contributions
+- 🚀 Exploring AI, Web Development and new technologies
 
-Every small contribution makes a difference.
+🎯 My Goals
+- Improve my problem-solving skills.
+- Learn from the open-source community.
+- Collaborate with developers.
+- Build meaningful projects.
 
-Let's build something amazing together!
+ 🌱 Let's Connect
+GitHub: https://github.com/Gitwithavni
 
+Looking forward to learning, contributing, and growing together!
+
+My first step into Open Source! 
