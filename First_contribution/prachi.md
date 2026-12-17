@@ -1,0 +1,1 @@
+patience and passion are two keys of success
